@@ -1,0 +1,12 @@
+{
+  "nessus": {
+    "host": "https://localhost:8834",
+    "access_key": "YOUR_NESSUS_ACCESS_KEY",
+    "secret_key": "YOUR_NESSUS_SECRET_KEY",
+    "scan_ids": [1, 2, 3]
+  },
+  "csv_files": [
+    "data/openvas_export.csv",
+    "data/nmap_vulns.csv"
+  ]
+}
